@@ -52,3 +52,6 @@ mcp.json
 
 # Logs
 *.log
+
+# OpenCode binaries (too large for GitHub)
+bin/
